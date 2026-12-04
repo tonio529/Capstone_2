@@ -36,3 +36,9 @@ There are 5 CSV files:
 - `customer_list.csv` - the rewards members
 
 To connect them I used Store ID, Prod Num, CategoryID, and RewardsID = cust_id.
+## Capstone 2 Slides
+[EmporiUm.Sales.Territory.Analysis.Presentation.pdf](https://github.com/user-attachments/files/35841795/EmporiUm.Sales.Territory.Analysis.Presentation.pdf)
+## capstone 2 video review 
+https://github.com/user-attachments/assets/f696c718-1117-409e-9e47-248e3f127db4
+
+
